@@ -1,0 +1,109 @@
+// All the Solutions of Programs in KN King Book 
+// P1 means Program No. 1
+// All Programs are converted into comments as whoever wants one program can take it .
+
+#include <stdio.h>
+// Program No. 1 (Ch 2 , P1)
+/*int main()
+{
+    printf("             *\n           *\n         *\n*      *\n *   *\n   *\n");
+    return 0;
+}*/
+
+//Program No. 2 (Ch 2 P2,3)
+/*#define pie_value 3.14f 
+int main()
+{
+    float radius ;
+    float volume ;
+    
+    printf("Please enter the value of radius:");
+    scanf("%f" , &radius);
+    
+    volume = fraction_volume_formula * pie_value * (radius * radius * radius);
+    printf("Volume of the Sphere:%.2f\n" , volume);
+    return 0;
+}*/
+
+//Program No. 3 (Ch 2 P4)
+/*#define five_percent_tax (5.0f/100.0f)
+int main()
+{
+    float amount;
+    printf("Enter the Amount(US Dollar):");
+    scanf("%f" , &amount);
+
+    float total_amount = amount + ( amount * five_percent_tax);
+    printf("Total Amount with Tax :%.2f\n" ,total_amount );
+    return 0;
+}*/
+
+//Program No. 4 (Ch 2 P5)
+/*int main()
+{
+    int x ;
+    printf("Enter the value of x:");
+    scanf("%d" , &x );
+
+   int equation ;
+   equation = 3 * ( x * x * x * x * x) + 2 * ( x * x * x * x) - 5 * (x * x * x) - (x * x) + 7 * (x) - 6 ;
+   printf("Solution of the equation:%d\n" , equation);
+   return 0 ;
+}*/
+
+//Program No. 5 (Ch 2 P5 P6)
+/*int main()
+{
+    int x ;
+    printf("Enter the value of x:");
+    scanf("%d" , &x );
+
+   int equation ;
+   equation = (((((3 * x + 2) * x - 5 ) *  x - 1 ) * x + 7 ) * x - 6);
+   printf("Solution of the equation:%d\n" , equation);
+   return 0 ;
+}*/
+
+// Program No. 6 (Ch 2 P7)
+/* int main()
+{
+    int amount;
+    printf("Enter the amount(US Dollar):");
+    scanf("%d" , &amount);
+
+    int twenty_dollar_bills , ten_dollar_bills , five_dollar_bills , one_dollar_bills ;
+    twenty_dollar_bills = amount / 20 ;
+    ten_dollar_bills = (amount-(20 * twenty_dollar_bills)) / 10 ;
+    five_dollar_bills = ((amount - (20 * twenty_dollar_bills)) - 10 * ten_dollar_bills) / 5 ;
+    one_dollar_bills = (((amount - (20 * twenty_dollar_bills)) 
+    - 10 * ten_dollar_bills) - 5 * five_dollar_bills ) / 1 ;
+    printf("$20 Bill:%d\n" , twenty_dollar_bills );
+    printf("$10 Bills:%d\n" , ten_dollar_bills );
+    printf("$5 Bills:%d\n" , five_dollar_bills );
+    printf("$1 Bills:%d\n" , one_dollar_bills );
+    return 0;
+} */
+
+// Program No. 7 (Ch 2 P8)
+/*int main()
+{
+    float amount , annual_interest_rate , monthly_payment;
+
+    printf("Enter the amount of the loan:");
+    scanf("%f" , &amount);
+    printf("Enter the Interest Rate(Annual):");
+    scanf("%f" , &annual_interest_rate );
+    printf("Enter the Monthly Payment:");
+    scanf("%f" , &monthly_payment);
+
+    float monthly_interest_rate = (annual_interest_rate / 100) / 12 ;
+    float after_first_payment = amount - monthly_payment + (amount*monthly_interest_rate) ;
+    float after_second_payment = after_first_payment - monthly_payment + (after_first_payment*monthly_interest_rate) ;
+    float after_third_payment = after_second_payment - monthly_payment + (after_second_payment*monthly_interest_rate);
+
+    printf("Balance remaning after the first payment:%.2f\n" , after_first_payment);
+    printf("Balance remaining after the second payment:%.2f\n" , after_second_payment);
+    printf("Balance remaining after the third payment:%.2f" , after_third_payment);
+
+    return 0;
+}*/
